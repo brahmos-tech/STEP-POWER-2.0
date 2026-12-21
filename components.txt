@@ -1,0 +1,25 @@
+STEP POWER 2.0 – COMPONENT LIST
+
+1. Arduino Uno – 1
+2. Piezoelectric Discs – 10
+3. 5.5V 1F Supercapacitor – 1
+4. Diodes (1N4007) – 4
+5. MT3608 Boost Converter – 1
+6. OLED I2C Display – 1
+7. IR Obstacle Avoidance Sensor – 1
+8. LEDs – As required
+9. Resistors – As required
+10. Breadboard – 1
+11. Jumper Wires – As required
+
+PROJECT DOMAIN:
+Energy Harvesting and Embedded Systems
+
+PROJECT CONTROLLER:
+Arduino Uno
+
+ENERGY CONVERSION:
+Mechanical Energy → Electrical Energy
+
+ENERGY STORAGE:
+Supercapacitor
